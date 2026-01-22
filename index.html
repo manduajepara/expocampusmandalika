@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mandalika Expo Campus</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Mandalika Expo Campus</h1>
+  <p>Media informasi, edukasi, dan pengembangan potensi mahasiswa.</p>
+
+  <div class="hero-actions">
+    <a href="#kegiatan" class="btn btn-primary">Lihat Kegiatan</a>
+    <a href="#tentang" class="btn btn-outline">Tentang Expo</a>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#">Beranda</a></li>
+    <li><a href="#tentang">Profil</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+</nav>
+
+<main class="container">
+
+  <section id="tentang">
+    <h2 class="section-title">Tentang Expo 2026</h2>
+    <p>
+      Mandalika Campus Expo merupakan kegiatan edukatif yang diselenggarakan di lingkungan sekolah untuk memberikan wawasan mengenai dunia perguruan tinggi kepada para siswa. Kegiatan ini menghadirkan berbagai perguruan tinggi dari dalam maupun luar daerah yang menyediakan informasi seputar program studi, jalur penerimaan mahasiswa baru, beasiswa, serta kehidupan kampus.
+
+      Dengan tema “<b>EXPLORE TO INSPIRE</b>”, Mandalika Campus Expo mengajak siswa untuk mengeksplorasi berbagai peluang pendidikan dan menemukan inspirasi dalam menentukan pilihan pendidikan lanjutan yang sesuai dengan minat, bakat, dan potensi diri. Melalui interaksi dan diskusi langsung dengan mahasiswa serta perwakilan perguruan tinggi, kegiatan ini diharapkan dapat membantu siswa merencanakan masa depan akademik dan karier secara lebih terarah dan matang.
+    </p>
+  </section>
+
+  <section id="kegiatan" class="spacer">
+    <h2 class="section-title">Highlight Kegiatan</h2>
+
+    <div class="cards">
+      <div class="card fullscreen-trigger" data-image="campus.jpeg">
+        <h3>Pameran Perguruan Tinggi</h3>
+        <p>
+          Ruang edukatif yang menghadirkan berbagai universitas
+          untuk menginspirasi siswa mengeksplorasi pilihan studi.
+        </p>
+        <span class="klik-info">Klik untuk melihat dokumentasi</span>
+      </div>
+
+      <div class="card fullscreen-trigger" data-image="sharing.png">
+        <h3>Seminar & Talkshow</h3>
+        <p>
+          Diskusi inspiratif bersama mahasiswa dan alumni
+          tentang kehidupan dan persiapan dunia kampus.
+        </p>
+        <span class="klik-info">Klik untuk melihat dokumentasi</span>
+      </div>
+
+      <div class="card fullscreen-trigger" data-image="sponsor.jpeg">
+        <h3>Open Sponsorship 2026</h3>
+        <p>
+          Dukung Mandalika Campus Expo 2026 sebagai sponsor dan dapatkan peluang branding melalui publikasi, serta interaksi langsung dengan peserta.
+        </p>
+        <span class="klik-info">Klik untuk melihat dokumentasi</span>
+      </div>
+    </div>
+
+    <div class="contact-area" id="kontak">
+      <button id="openContact" class="btn btn-primary">
+        Hubungi Panitia / Sponsorship
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Mandalika Expo Campus. All rights reserved.</p>
+</footer>
+
+<div id="fullscreenOverlay" class="overlay">
+  <span class="close-btn">&times;</span>
+  <img id="overlayImage" src="" alt="Dokumentasi Expo">
+</div>
+
+<div id="contactPopup" class="popup hidden">
+  <div class="popup-box">
+    <h3>Info Sponsorship</h3>
+    <p>Hubungi kami di:</p>
+    
+    <div class="social-links">
+      <a href="https://www.instagram.com/expo.mandalika" target="_blank" rel="noopener" class="ig">Instagram</a>
+      <a href="https://www.tiktok.com/@expomandalika" target="_blank" rel="noopener" class="tt">TikTok</a>
+    </div>
+
+    <button id="closePopup">Tutup</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
